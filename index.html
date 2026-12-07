@@ -211,6 +211,13 @@
 
     .publications-list { gap: 1.7rem; }
 
+    .authorship-note {
+      margin: .4rem 0 0;
+      color: #475260;
+      font-size: .875rem;
+      line-height: 1.45;
+    }
+
     .publications-list h3 {
       margin: 0;
       font-size: 1.125rem;
@@ -222,6 +229,11 @@
       margin: .42rem 0 .22rem;
       line-height: 1.55;
       color: #38434f;
+    }
+
+    .publication-authors sup {
+      font-size: .75em;
+      line-height: 0;
     }
 
     .publication-venue {
@@ -304,7 +316,10 @@
       </section>
 
       <section class="detail-section" aria-labelledby="publications">
-        <h2 id="publications">Publications</h2>
+        <div>
+          <h2 id="publications">Publications</h2>
+          <p class="authorship-note">* Co-first authors</p>
+        </div>
         <ul class="publications-list">
           <li>
             <h3><a href="https://doi.org/10.1101/2025.07.11.664424">MGMG: Cell Morphology-Guided Molecule Generation for Drug Discovery</a></h3>
@@ -313,12 +328,12 @@
           </li>
           <li>
             <h3><a href="https://arxiv.org/abs/2611.11958">OriDynamics: Towards a World Model for Biomolecular Dynamics</a></h3>
-            <p class="publication-authors">Jiahao Yang, Dong Liu, Hongliang Li, Ji Chen, Yuehua Liu, <strong>Daoyun Ding</strong>, Duo An, Jun Li, Jiahua Rao, Ziqiao Zhang, Peicong Lin, and Shuangjia Zheng</p>
+            <p class="publication-authors">Jiahao Yang<sup role="img" aria-label="Co-first author">*</sup>, Dong Liu<sup role="img" aria-label="Co-first author">*</sup>, Hongliang Li, Ji Chen, Yuehua Liu, <strong>Daoyun Ding</strong>, Duo An, Jun Li, Jiahua Rao, Ziqiao Zhang, Peicong Lin, and Shuangjia Zheng</p>
             <p class="publication-venue"><i>arXiv</i> preprint, <time datetime="2026">2026</time></p>
           </li>
           <li>
             <h3><a href="https://doi.org/10.64898/2026.11.03.764142">Error-Controlled Discovery of Protein Interactions via Conformal Calibration</a></h3>
-            <p class="publication-authors">Yifan Yang, Dehan Li, <strong>Daoyun Ding</strong>, Lingfeng Shi, Han Zhou, and Yang Young Lu</p>
+            <p class="publication-authors">Yifan Yang<sup role="img" aria-label="Co-first author">*</sup>, Dehan Li<sup role="img" aria-label="Co-first author">*</sup>, <strong>Daoyun Ding</strong><sup role="img" aria-label="Co-first author">*</sup>, Lingfeng Shi, Han Zhou, and Yang Young Lu</p>
             <p class="publication-venue"><i>bioRxiv</i> preprint, <time datetime="2026">2026</time></p>
           </li>
         </ul>
